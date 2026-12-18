@@ -64,6 +64,7 @@ css/, js/, fonts/, images/, img/   Assets
 1. Copy the project into your web server's document root.
 2. Create a MySQL database named `projetfinformation` with the tables used by the application: `utilisateur`, `produit`, `categorie`, `color`, `taille`, `sexe`, `cart` and `commande`.
 3. Set your database credentials in `config.php` (mysqli) and `connx.php` (PDO).
+   For the Facebook login page, set your Facebook app secret in the `FB_APP_SECRET` environment variable (for example `SetEnv FB_APP_SECRET your_secret` in the Apache configuration); it is not stored in the code.
 4. To send verification emails, configure PHP's `mail()` function on your server.
 5. Open the site in your browser, for example `http://localhost/<project-folder>/index.php`.
 

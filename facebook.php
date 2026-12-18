@@ -16,7 +16,7 @@ use Facebook\Exceptions\FacebookSDKException;
 /*Step 1: Enter Credentials*/
 $fb = new \Facebook\Facebook([
     'app_id' => '2886474498108527',
-    'app_secret' => '5645fddafabf13493d98beb99446e665',
+    'app_secret' => getenv('FB_APP_SECRET'), // set in the server environment, e.g. Apache: SetEnv FB_APP_SECRET your_secret
     'default_graph_version' => 'v5',
     //'default_access_token' => '{access-token}', // optional
 ]);
